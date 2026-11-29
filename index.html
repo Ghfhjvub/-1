@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="فرسان للدعاية والإعلان والطباعة في بورتسودان. تصميم الهويات والشعارات، الطباعة، البنرات واللافتات، والهدايا الدعائية وكروت الدعوات.">
+  <meta property="og:title" content="فرسان | للدعاية والإعلان والطباعة">
+  <meta property="og:description" content="نحوّل أفكارك إلى حضور بصري لا يُنسى. بورتسودان، السودان.">
+  <meta property="og:type" content="website">
+  <title>فرسان | للدعاية والإعلان والطباعة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080808;--panel:#111111;--panel2:#191919;--gold:#00C9F2;--gold2:#FFFFFF;--cyan:#00C9F2;--magenta:#FF00A8;--yellow:#FFE500;--text:#FFFFFF;--muted:#B8B8B8;--line:rgba(0,201,242,.2);--white:#FFFFFF;--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Cairo",sans-serif;line-height:1.8;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
+    .noise{position:fixed;inset:0;pointer-events:none;opacity:.035;z-index:10;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+    .container{width:min(1160px,calc(100% - 44px));margin:auto}.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold2),transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(16,16,15,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:44px;height:44px;border:1px solid var(--gold);display:grid;place-items:center;border-radius:14px;color:var(--gold2);font-weight:900;font-size:22px;transform:rotate(-4deg)}.brand-name{font-weight:900;font-size:23px;letter-spacing:1px;line-height:1.15}.brand-sub{font:600 9px Manrope,sans-serif;letter-spacing:2px;color:var(--gold);direction:ltr;text-align:right}
+    .links{display:flex;align-items:center;gap:27px;color:#d3d0c9;font-size:13px}.links a{transition:.25s}.links a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:999px;background:var(--gold);color:#080808;font-weight:800;font-size:13px;transition:.25s;border:1px solid var(--gold);cursor:pointer}.nav-cta:hover,.btn:hover{background:var(--gold2);transform:translateY(-3px);box-shadow:0 12px 30px #00C9F225}.menu-btn{display:none;background:none;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:20px}
+    .hero{position:relative;min-height:690px;display:grid;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 15% 45%,#00C9F222,transparent 38%),linear-gradient(115deg,#080808 15%,#171713 62%,#151515)}.hero:before{content:"";position:absolute;width:510px;height:510px;border:1px solid #00C9F225;border-radius:50%;left:-160px;top:80px;box-shadow:0 0 0 55px #00C9F208,0 0 0 110px #00C9F205}.hero:after{content:"F";position:absolute;left:8%;top:5%;font:900 clamp(260px,40vw,560px) Manrope;color:#ffffff08;line-height:1;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px;position:relative;z-index:1;padding:75px 0 90px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:.5px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}h1{font-size:clamp(42px,6vw,76px);line-height:1.2;margin:22px 0 18px;font-weight:900;letter-spacing:-2px}h1 span{color:var(--gold);display:block}.hero-copy{color:#C8C8C8;max-width:550px;font-size:16px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn-outline{background:transparent;color:var(--text);border:1px solid #ffffff35}.btn-outline:hover{border-color:var(--gold);color:var(--gold2);background:#00C9F20d}.hero-note{display:flex;align-items:center;gap:12px;margin-top:46px;color:#B8B8B8;font-size:12px}.note-line{height:1px;width:48px;background:var(--gold)}
+    .hero-art{position:relative;min-height:480px;display:grid;place-items:center}.art-frame{width:min(100%,470px);aspect-ratio: .9;position:relative;border:1px solid #00C9F255;border-radius:48% 48% 18px 18px;padding:13px;background:linear-gradient(145deg,#ffffff10,#ffffff02);transform:rotate(2deg)}.art-inner{height:100%;border-radius:48% 48% 12px 12px;overflow:hidden;position:relative;background:linear-gradient(145deg,#161616,#111111 58%,#8c6d3d)}.art-inner:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0b0a 2%,transparent 75%),url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85") center/cover;opacity:.62;mix-blend-mode:screen}.art-inner:after{content:"FURSAN";position:absolute;bottom:35px;left:0;right:0;text-align:center;font:900 clamp(42px,7vw,72px) Manrope;letter-spacing:8px;color:#f5e7c8;text-shadow:0 6px 35px #000}.floating-card{position:absolute;bottom:45px;right:-15px;background:#FFFFFF;color:#080808;padding:16px 20px;border-radius:15px;box-shadow:0 20px 50px #0008;font-size:12px;font-weight:800;transform:rotate(-4deg)}.floating-card b{display:block;font:800 23px Manrope;color:#00A7CC;direction:ltr}
+    .section{padding:105px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}.kicker{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}.section h2{font-size:clamp(30px,4vw,46px);line-height:1.3;margin:10px 0 0;font-weight:900}.section-desc{max-width:440px;color:var(--muted);font-size:14px;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:linear-gradient(145deg,#1e1e1b,#151513);border:1px solid #ffffff0d;border-radius:var(--radius);padding:28px;min-height:230px;position:relative;overflow:hidden;transition:.35s}.service:hover{transform:translateY(-7px);border-color:#00C9F266;background:linear-gradient(145deg,#181818,#111111)}.service:after{content:"";position:absolute;width:130px;height:130px;border:1px solid #00C9F220;border-radius:50%;left:-50px;bottom:-60px;transition:.4s}.service:hover:after{transform:scale(1.5)}.service-icon{width:48px;height:48px;border-radius:15px;background:#00C9F218;color:var(--gold2);display:grid;place-items:center;font-size:22px;margin-bottom:22px}.service h3{margin:0 0 8px;font-size:18px}.service p{margin:0;color:var(--muted);font-size:13px}.service .arrow{position:absolute;left:25px;top:28px;color:var(--gold);font-size:20px}
+    .about{background:#111111;border-block:1px solid #ffffff0a}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.about-visual{min-height:410px;position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(145deg,#242424,#211e17 70%)}.about-visual img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;opacity:.6;mix-blend-mode:luminosity}.about-visual:after{content:"CREATIVE";position:absolute;bottom:20px;left:24px;font:900 48px Manrope;letter-spacing:5px;color:#fff9}.about-copy p{color:var(--muted);font-size:14px}.values{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}.value{border-right:2px solid var(--gold);padding:4px 14px}.value b{display:block;font-size:14px}.value span{font-size:12px;color:var(--muted)}
+    .portfolio{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:220px 220px;gap:14px}.work{position:relative;border-radius:20px;overflow:hidden;background:#202020}.work:first-child{grid-row:span 2}.work img{width:100%;height:100%;object-fit:cover;transition:.7s;filter:saturate(.75)}.work:hover img{transform:scale(1.08);filter:saturate(1)}.work:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,#000c)}.work-label{position:absolute;bottom:18px;right:20px;z-index:1}.work-label b{display:block;font-size:16px}.work-label span{font-size:11px;color:#ddd}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:24px;border-top:1px solid var(--line);position:relative}.step-num{font:800 36px Manrope;color:var(--gold);opacity:.75}.step h3{font-size:16px;margin:10px 0 5px}.step p{font-size:12px;color:var(--muted);margin:0}
+    .contact{background:radial-gradient(ellipse at 85% 20%,#FF00A822,transparent 35%),#111111;border-block:1px solid #ffffff0c}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}.contact-info p{color:var(--muted);font-size:14px}.contact-item{display:flex;gap:14px;align-items:center;margin-top:22px}.contact-icon{width:44px;height:44px;border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;color:var(--gold2)}.contact-item small{display:block;color:var(--muted);font-size:11px}.contact-item b{font-size:14px;direction:ltr;display:inline-block}.form{background:#080808;border:1px solid #ffffff12;border-radius:24px;padding:28px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{margin-bottom:14px}.field label{display:block;color:#d6d0c4;font-size:12px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;background:#1b1b18;border:1px solid #ffffff18;border-radius:12px;padding:13px;color:var(--text);font:inherit;font-size:13px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field textarea{min-height:100px;resize:vertical}.form .btn{width:100%;border:0}
+    footer{padding:35px 0;background:#0c0c0b}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-copy{font-size:11px;color:#88847c}.footer-links{display:flex;gap:18px;color:#c5c0b5;font-size:12px}.whatsapp{position:fixed;bottom:22px;left:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1eaa65;color:white;display:grid;place-items:center;font-size:25px;box-shadow:0 8px 30px #0008;transition:.25s}.whatsapp:hover{transform:translateY(-5px) scale(1.04)}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+
+    .brand-logo{display:block;width:148px;height:68px;object-fit:contain;background:#fff;border-radius:10px;padding:4px}
+    .footer-logo{width:132px;height:62px}
+    .brand-mark{background:#fff;border-color:var(--cyan);color:#080808}
+    .logo-showcase{background:#fff!important;display:grid;place-items:center;padding:18px}
+    .logo-showcase:before,.logo-showcase:after{display:none!important}
+    .logo-showcase img{position:relative;z-index:2;width:100%;height:100%;object-fit:contain}
+    .hero{background:radial-gradient(ellipse at 15% 45%,#00C9F222,transparent 38%),radial-gradient(ellipse at 85% 10%,#FF00A815,transparent 28%),linear-gradient(115deg,#080808 15%,#111 62%,#191919)}
+    .hero:before{border-color:#00C9F244;box-shadow:0 0 0 55px #FF00A80a,0 0 0 110px #FFE50008}
+    .hero:after{color:#00C9F20a}
+    .eyebrow{color:var(--cyan)}.eyebrow:before{background:var(--magenta)}
+    .floating-card{background:#fff;color:#080808}.floating-card b{color:#009fca}
+    .service:hover{background:linear-gradient(145deg,#171d1f,#111);border-color:#00C9F277}
+    .service-icon{background:#00C9F21a;color:#00C9F2}
+    .service:nth-child(3n+2) .service-icon{background:#FF00A81a;color:#FF00A8}
+    .service:nth-child(3n) .service-icon{background:#FFE5001a;color:#FFE500}
+    .value{border-right-color:var(--cyan)}
+    .step-num{color:var(--cyan)}
+    .contact{background:radial-gradient(ellipse at 85% 20%,#FF00A81b,transparent 35%),radial-gradient(ellipse at 5% 90%,#00C9F214,transparent 30%),#111}
+    .btn{background:var(--cyan);border-color:var(--cyan);color:#080808}
+    .btn:hover{background:#52ddf8;border-color:#52ddf8}
+    .btn-outline{background:transparent;color:#fff;border-color:#ffffff45}
+    .btn-outline:hover{border-color:var(--magenta);color:#fff;background:#FF00A815}
+    .nav-cta{background:var(--cyan);border-color:var(--cyan)}
+    .topline{background:linear-gradient(90deg,transparent,#00C9F2,#FF00A8,#FFE500,transparent)}
+    .art-frame{border-color:#00C9F277;background:linear-gradient(145deg,#00C9F21a,#FF00A80a)}
+    .contact-icon{color:var(--cyan);border-color:#00C9F244}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan)}
+    .kicker{color:var(--cyan)}
+    .whatsapp{background:#1eaa65}
+
+
+    .brand-logo{width:150px;height:68px;object-fit:contain;background:#fff;border-radius:9px;padding:3px}
+    .footer-logo{width:132px;height:62px}
+    .logo-showcase{background:#fff!important;padding:12px!important;display:grid;place-items:center}
+    .logo-showcase:before,.logo-showcase:after{display:none!important}
+    .logo-showcase img{position:relative!important;inset:auto!important;width:100%!important;height:100%!important;object-fit:contain!important;mix-blend-mode:normal!important;opacity:1!important}
+    .whatsapp{font-size:0}
+    .whatsapp svg{width:31px;height:31px;display:block}
+    .team-section{background:#101010;border-block:1px solid #ffffff0a}
+    .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .team-card{background:linear-gradient(145deg,#1b1b1b,#111);border:1px solid #ffffff12;border-radius:20px;overflow:hidden;display:flex;align-items:center;gap:16px;padding:18px;min-height:112px}
+    .team-avatar{width:68px;height:68px;flex:0 0 68px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(145deg,#00C9F225,#FF00A820);border:1px solid #00C9F244;color:#00C9F2;font-size:27px}
+    .team-meta b{display:block;font-size:15px}.team-meta span{font-size:12px;color:#aaa}
+    .team-note{font-size:11px;color:#999;margin-top:18px}
+    @media(max-width:700px){.team-grid{grid-template-columns:1fr}.brand-logo{width:112px;height:54px}.footer-logo{width:125px}}
+
+    @media(max-width:900px){.links{gap:14px}.hero-grid{gap:20px}.services{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.contact-grid{gap:25px}}
+    @media(max-width:700px){.container{width:min(100% - 30px,560px)}.nav{height:70px}.menu-btn{display:block}.nav-cta{display:none}.links{display:none;position:absolute;top:70px;right:0;left:0;background:#111111;padding:20px 25px 25px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{min-height:auto}.hero-grid{grid-template-columns:1fr;padding:72px 0 55px}.hero-art{min-height:360px;grid-row:1}.art-frame{width:75%;max-width:330px}.floating-card{right:0;bottom:20px}.hero-copy{font-size:14px}.hero-note{margin-top:28px}.section{padding:75px 0}.section-head{display:block}.section-desc{margin-top:15px}.services{grid-template-columns:1fr}.service{min-height:190px}.about-grid,.contact-grid{grid-template-columns:1fr}.about-visual{min-height:300px}.portfolio{grid-template-columns:1fr 1fr;grid-template-rows:220px 170px 170px}.work:first-child{grid-column:span 2;grid-row:auto}.process{grid-template-columns:1fr 1fr}.form-row{grid-template-columns:1fr}.footer-row{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+<div class="noise"></div><div class="topline"></div>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="فرسان الصفحة الرئيسية"><img class="brand-logo" src="fursan-logo.png" alt="شعار فرسان للدعاية والإعلان"></a>
+    <nav class="links" id="navLinks"><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عن فرسان</a><a href="#team">فريق العمل</a><a href="#work">أعمالنا</a><a href="#contact">تواصل معنا</a></nav>
+    <a class="nav-cta" href="https://wa.me/249912342873" target="_blank" rel="noopener">اطلب خدمتك <span>↗</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home"><div class="container hero-grid">
+    <div class="hero-content reveal"><div class="eyebrow">إبداع يُرى… وهوية تبقى</div><h1>نصنع حضورك<br><span>بأسلوب فرسان.</span></h1><p class="hero-copy">من الفكرة الأولى إلى التنفيذ النهائي، نساعدك على تقديم علامتك التجارية بصورة تلفت الانتباه وتترك أثراً. خدمات التصميم والطباعة والدعاية والإعلان في بورتسودان.</p>
+      <div class="hero-actions"><a class="btn" href="#contact">ابدأ مشروعك <span>↙</span></a><a class="btn btn-outline" href="#work">اكتشف أعمالنا</a></div>
+      <div class="hero-note"><span class="note-line"></span> حلول إبداعية للأفراد والشركات والمناسبات</div>
+    </div>
+    <div class="hero-art reveal"><div class="art-frame"><div class="art-inner logo-showcase"><img src="fursan-logo.png" alt="الشعار الرسمي لفرسان"></div></div><div class="floating-card"><b>IDEAS → IMPACT</b>من الفكرة إلى أثر ملموس</div></div>
+  </div></section>
+  <section class="section" id="services"><div class="container">
+    <div class="section-head reveal"><div><div class="kicker">ماذا نقدم؟ / OUR SERVICES</div><h2>كل ما تحتاجه علامتك<br>في مكان واحد.</h2></div><p class="section-desc">مجموعة من الخدمات الإبداعية والإنتاجية التي تساعدك على بناء صورة متناسقة، من التصميم وحتى المنتج النهائي.</p></div>
+    <div class="services">
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">▤</div><h3>الطباعة</h3><p>حلول طباعة لموادك التجارية والترويجية، مع الاهتمام بالتفاصيل وجودة المظهر.</p></article>
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">✦</div><h3>الدعاية والإعلان</h3><p>أفكار ومواد إعلانية تساعد رسالتك على الوصول والظهور بصورة مميزة.</p></article>
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">◈</div><h3>الشعارات والهويات</h3><p>تصميم شعار وهوية بصرية تعكس شخصية مشروعك وتمنحه حضوراً متناسقاً.</p></article>
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">▱</div><h3>اللافتات واللوحات</h3><p>تصميم وتجهيز اللوحات والمواد البصرية التي تعرّف بموقعك ونشاطك.</p></article>
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">◇</div><h3>الهدايا الدعائية</h3><p>لمسات تحمل اسم علامتك وتحوّل الهدايا إلى وسيلة تواصل وتذكّر.</p></article>
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">▧</div><h3>كروت الأفراح والدعوات</h3><p>تصاميم دعوات للمناسبات بلمسات أنيقة تعبّر عن المناسبة وأصحابها.</p></article>
+      <article class="service reveal"><span class="arrow">↗</span><div class="service-icon">▤</div><h3>البنرات والفلكس</h3><p>مواد إعلانية للمحلات والفعاليات والحملات بمقاسات تناسب احتياجك.</p></article>
+    </div>
+  </div></section>
+  <section class="section about" id="about"><div class="container about-grid">
+    <div class="about-visual reveal"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1000&q=85" alt="مشهد إبداعي من تجهيزات الفعاليات والطباعة" loading="lazy"></div>
+    <div class="about-copy reveal"><div class="kicker">من نحن؟ / ABOUT FURSAN</div><h2>أفكارك تستحق<br>أن تظهر بأفضل صورة.</h2><p>فرسان للدعاية والإعلان والطباعة في بورتسودان. نعمل على تقديم خدمات التصميم والطباعة والإعلان بما يساعد الأفراد وأصحاب الأعمال على إبراز أفكارهم ومشروعاتهم.</p><p>نؤمن أن التفاصيل تصنع الفرق؛ لذلك يبدأ كل عمل بفهم احتياجك، ثم اختيار الشكل المناسب، وصولاً إلى تنفيذ يعبّر عنك.</p>
+      <div class="values"><div class="value"><b>اهتمام بالتفاصيل</b><span>كل عنصر له قيمة</span></div><div class="value"><b>حلول متنوعة</b><span>من التصميم إلى الطباعة</span></div><div class="value"><b>تواصل مباشر</b><span>ناقش طلبك بسهولة</span></div><div class="value"><b>بورتسودان</b><span>السودان</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="section team-section" id="team"><div class="container">
+    <div class="section-head reveal"><div><div class="kicker">فريقنا / OUR TEAM</div><h2>الأشخاص وراء<br>كل فكرة مميزة.</h2></div><p class="section-desc">تعرّف على فريق فرسان. ستُعرض هنا أسماء العاملين وصورهم ومسؤولياتهم بعد تزويدنا بالبيانات المعتمدة من المؤسسة.</p></div>
+    <div class="team-grid">
+      <article class="team-card reveal"><div class="team-avatar">＋</div><div class="team-meta"><b>اسم الموظف</b><span>الإدارة والإشراف</span></div></article>
+      <article class="team-card reveal"><div class="team-avatar">✦</div><div class="team-meta"><b>اسم الموظف</b><span>التصميم والإبداع</span></div></article>
+      <article class="team-card reveal"><div class="team-avatar">▤</div><div class="team-meta"><b>اسم الموظف</b><span>الطباعة والتنفيذ</span></div></article>
+    </div>
+    <p class="team-note">هذه خانات تجريبية وليست أسماء عاملين حقيقية. أرسل أسماء الفريق وصورهم ومسمياتهم الوظيفية لاستبدالها.</p>
+  </div></section>
+
+  <section class="section" id="work"><div class="container">
+    <div class="section-head reveal"><div><div class="kicker">مختارات بصرية / OUR WORK</div><h2>مساحة لأعمال<br>تتحدث عن نفسها.</h2></div><p class="section-desc">هذه صور توضيحية مؤقتة لطبيعة الخدمات. تُستبدل بصور أعمال فرسان الحقيقية قبل إطلاق الموقع رسمياً.</p></div>
+    <div class="portfolio">
+      <div class="work reveal"><img src="https://images.unsplash.com/photo-1634942536790-2534db7a7a2d?auto=format&fit=crop&w=1100&q=85" alt="نماذج هوية بصرية" loading="lazy"><div class="work-label"><b>الهوية البصرية</b><span>Brand Identity</span></div></div>
+      <div class="work reveal"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=85" alt="مطبوعات ورقية" loading="lazy"><div class="work-label"><b>المطبوعات</b><span>Print Design</span></div></div>
+      <div class="work reveal"><img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=85" alt="تصميم جرافيكي" loading="lazy"><div class="work-label"><b>التصميم الإبداعي</b><span>Creative Design</span></div></div>
+      <div class="work reveal"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=85" alt="بيئة عمل وتصميم" loading="lazy"><div class="work-label"><b>حلول الشركات</b><span>Business Solutions</span></div></div>
+      <div class="work reveal"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="دعوات مناسبات" loading="lazy"><div class="work-label"><b>دعوات المناسبات</b><span>Invitations</span></div></div>
+    </div>
+  </div></section>
+  <section class="section"><div class="container"><div class="section-head reveal"><div><div class="kicker">كيف نعمل؟ / THE PROCESS</div><h2>خطوات واضحة،<br>من الطلب إلى الإنجاز.</h2></div></div>
+    <div class="process"><div class="step reveal"><div class="step-num">01</div><h3>أخبرنا بفكرتك</h3><p>شاركنا نوع الخدمة والهدف من المشروع.</p></div><div class="step reveal"><div class="step-num">02</div><h3>نحدد التفاصيل</h3><p>نناقش المقاسات والكمية والتصميم والموعد.</p></div><div class="step reveal"><div class="step-num">03</div><h3>اعتماد العرض</h3><p>نتفق على التفاصيل والتكلفة قبل التنفيذ.</p></div><div class="step reveal"><div class="step-num">04</div><h3>التنفيذ والتسليم</h3><p>تبدأ مرحلة تنفيذ طلبك وفق الاتفاق.</p></div></div>
+  </div></section>
+  <section class="section contact" id="contact"><div class="container contact-grid">
+    <div class="contact-info reveal"><div class="kicker">لنتحدث عن مشروعك / CONTACT</div><h2>جاهز تبدأ؟<br>نحن بانتظار فكرتك.</h2><p>أرسل تفاصيل طلبك وسنفتح لك محادثة واتساب مع رسالة جاهزة لتسهيل التواصل.</p>
+      <div class="contact-item"><div class="contact-icon">✆</div><div><small>الهاتف / واتساب</small><b>+249 91 234 2873</b></div></div>
+      <div class="contact-item"><div class="contact-icon">⌖</div><div><small>الموقع</small><b style="direction:rtl">بورتسودان، ولاية البحر الأحمر، السودان</b></div></div>
+      <div class="contact-item"><div class="contact-icon">◎</div><div><small>العنوان المنشور على الدليل</small><b>J687+8FF, Port Sudan</b></div></div>
+    </div>
+    <form class="form reveal" id="quoteForm"><div class="form-row"><div class="field"><label for="name">الاسم</label><input id="name" required placeholder="اسمك الكريم"></div><div class="field"><label for="phone">رقم التواصل</label><input id="phone" placeholder="رقم الهاتف"></div></div>
+      <div class="field"><label for="service">الخدمة المطلوبة</label><select id="service" required><option value="">اختر الخدمة</option><option>الطباعة</option><option>الدعاية والإعلان</option><option>تصميم شعار وهوية بصرية</option><option>اللافتات واللوحات</option><option>الهدايا الدعائية</option><option>كروت الأفراح والدعوات</option><option>البنرات والفلكس</option><option>خدمة أخرى</option></select></div>
+      <div class="field"><label for="details">تفاصيل الطلب</label><textarea id="details" placeholder="اكتب المقاس أو الكمية أو الموعد أو أي تفاصيل مهمة..."></textarea></div>
+      <button class="btn" type="submit">إرسال الطلب عبر واتساب <span>↗</span></button>
+    </form>
+  </div></section>
+</main>
+<footer><div class="container footer-row"><a class="brand" href="#home"><img class="brand-logo footer-logo" src="fursan-logo.png" alt="شعار فرسان"></a><div class="footer-copy">© <span id="year"></span> فرسان للدعاية والإعلان والطباعة — جميع الحقوق محفوظة</div><div class="footer-links"><a href="#services">الخدمات</a><a href="#team">فريق العمل</a><a href="#work">الأعمال</a><a href="#contact">تواصل</a></div></div></footer>
+<a class="whatsapp" href="https://wa.me/249912342873" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3.2A12.65 12.65 0 0 0 5.2 22.38L3.5 28.6l6.38-1.67A12.66 12.66 0 1 0 16.04 3.2Zm0 22.98c-1.9 0-3.77-.51-5.4-1.49l-.39-.23-3.78.99 1.01-3.68-.25-.4a10.5 10.5 0 1 1 8.81 4.81Zm5.76-7.87c-.31-.16-1.84-.91-2.13-1.02-.29-.11-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.18.21-.37.24-.68.08-.31-.16-1.31-.48-2.5-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.32-.25-.6-.51-.52-.71-.53h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.38 4.75.75.32 1.33.51 1.78.65.75.24 1.43.21 1.97.13.6-.09 1.84-.75 2.1-1.48.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg>
+    </a>
+<script>
+  const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  document.getElementById('quoteForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const phone=document.getElementById('phone').value.trim();
+    const service=document.getElementById('service').value;
+    const details=document.getElementById('details').value.trim();
+    const message=`مرحباً فرسان، أريد الاستفسار عن طلب جديد.\nالاسم: ${name}\nرقم التواصل: ${phone||'غير محدد'}\nالخدمة: ${service}\nالتفاصيل: ${details||'لا توجد تفاصيل إضافية'}`;
+    window.open('https://wa.me/249912342873?text='+encodeURIComponent(message),'_blank','noopener');
+  });
+</script>
+</body>
+</html>
