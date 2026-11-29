@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#FFFFFF">
   <meta name="description" content="فرسان للدعاية والإعلان والطباعة في بورتسودان. تصميم الهويات والشعارات، الطباعة، البنرات واللافتات، والهدايا الدعائية وكروت الدعوات.">
   <meta property="og:title" content="فرسان | للدعاية والإعلان والطباعة">
   <meta property="og:description" content="نحوّل أفكارك إلى حضور بصري لا يُنسى. بورتسودان، السودان.">
@@ -77,9 +77,248 @@
     .team-note{font-size:11px;color:#999;margin-top:18px}
     @media(max-width:700px){.team-grid{grid-template-columns:1fr}.brand-logo{width:112px;height:54px}.footer-logo{width:125px}}
 
+
+    /* FURSAN PREMIUM LIGHT-FIRST DESIGN */
+    :root{
+      --bg:#ffffff;--panel:#f7f9fa;--panel2:#eef3f5;--gold:#00C9F2;--gold2:#080808;
+      --cyan:#00C9F2;--magenta:#FF00A8;--yellow:#FFE500;--text:#101214;--muted:#606b70;
+      --line:rgba(8,8,8,.10);--white:#fff;--radius:24px;
+      --shadow:0 18px 55px rgba(10,25,35,.08);
+    }
+    body{background:var(--bg);color:var(--text);font-family:"Cairo",sans-serif}
+    header{background:rgba(255,255,255,.88);border-bottom:1px solid rgba(8,8,8,.08);box-shadow:0 5px 24px rgba(0,0,0,.035)}
+    .brand-logo{background:#fff;box-shadow:0 5px 22px rgba(0,0,0,.06)}
+    .links{color:#41494d}
+    .links a:hover{color:#009fc5}
+    .nav-tools{display:flex;align-items:center;gap:9px}
+    .utility-btn{height:38px;min-width:40px;padding:0 11px;border:1px solid rgba(0,0,0,.13);border-radius:12px;background:#fff;color:#111;font:800 12px Manrope,sans-serif;cursor:pointer;transition:.2s}
+    .utility-btn:hover{border-color:var(--cyan);transform:translateY(-2px)}
+    .theme-toggle{font-size:18px}
+    .admin-link{font-size:12px;font-weight:800;border:1px solid rgba(0,0,0,.14);padding:8px 13px;border-radius:12px;color:#111;background:#fff}
+    .admin-link:hover{background:#080808;color:#fff}
+    .nav-cta,.btn{background:#080808;color:#fff;border-color:#080808}
+    .nav-cta:hover,.btn:hover{background:var(--cyan);border-color:var(--cyan);color:#080808;box-shadow:0 12px 30px #00C9F225}
+    .hero{min-height:660px;background:radial-gradient(ellipse at 12% 50%,#00C9F21c,transparent 38%),radial-gradient(ellipse at 85% 12%,#FF00A812,transparent 26%),linear-gradient(115deg,#fff 0%,#f7fbfc 60%,#f1f7f9 100%)}
+    .hero:before{border-color:#00C9F244;box-shadow:0 0 0 55px #00C9F20a,0 0 0 110px #FF00A806}
+    .hero:after{color:#00C9F20b}
+    .eyebrow{color:#008eae}
+    .hero-copy,.hero-note{color:#59656a}
+    .btn-outline{background:#fff;color:#111;border-color:#111}
+    .btn-outline:hover{background:#080808;color:#fff;border-color:#080808}
+    .art-frame{border-color:#00C9F288;background:linear-gradient(145deg,#00C9F218,#FF00A808);box-shadow:0 28px 70px rgba(0,90,120,.12)}
+    .floating-card{box-shadow:0 18px 45px rgba(0,0,0,.14)}
+    .section{background:#fff}
+    .section-head h2,.section h2{color:#101214}
+    .section-desc{color:#687277}
+    .service{background:linear-gradient(145deg,#fff,#f5f8f9);border:1px solid rgba(8,8,8,.08);box-shadow:0 12px 35px rgba(0,0,0,.035)}
+    .service:hover{background:#fff;box-shadow:0 22px 48px rgba(0,100,130,.12);border-color:#00C9F277}
+    .service h3{color:#111}
+    .service p{color:#657176}
+    .about{background:#f5f8f9;border-block:1px solid #e8eef0}
+    .about-copy p{color:#5e696e}
+    .value span{color:#667176}
+    .portfolio .work{box-shadow:0 12px 35px rgba(0,0,0,.08)}
+    .step{border-top-color:#dce5e8}
+    .step h3{color:#111}
+    .step p{color:#687277}
+    .contact{background:radial-gradient(ellipse at 85% 20%,#FF00A810,transparent 35%),radial-gradient(ellipse at 5% 90%,#00C9F214,transparent 30%),#f4f8f9;border-block:1px solid #e7eef0}
+    .contact-info p{color:#5e696e}
+    .contact-item small{color:#657176}
+    .contact-item b{color:#111}
+    .contact-icon{border-color:#00C9F244;color:#008eae}
+    .form{background:#fff;border:1px solid #e1e8eb;box-shadow:var(--shadow)}
+    .field label{color:#303a3e}
+    .field input,.field select,.field textarea{background:#f7f9fa;color:#111;border-color:#dce4e7}
+    .field input::placeholder,.field textarea::placeholder{color:#929da2}
+    footer{background:#080808}
+    .team-section{background:#f5f8f9;border-block:1px solid #e7eef0}
+    .team-card{background:#fff;border:1px solid #e1e8eb;box-shadow:0 10px 30px rgba(0,0,0,.04)}
+    .team-meta b{color:#111}
+    .team-meta span,.team-note{color:#667176}
+    .noise{opacity:.012}
+    .whatsapp{box-shadow:0 10px 28px rgba(0,0,0,.18)}
+    /* Dark theme is opt-in; first visit always opens in light mode. */
+    body[data-theme="dark"]{
+      --bg:#080808;--panel:#111;--panel2:#191919;--text:#fff;--muted:#b8b8b8;--line:rgba(0,201,242,.2);
+    }
+    body[data-theme="dark"] header{background:rgba(8,8,8,.88);border-color:#ffffff12}
+    body[data-theme="dark"] .links{color:#d3d0c9}
+    body[data-theme="dark"] .utility-btn,body[data-theme="dark"] .admin-link{background:#171717;color:#fff;border-color:#ffffff25}
+    body[data-theme="dark"] .hero{background:radial-gradient(ellipse at 15% 45%,#00C9F222,transparent 38%),radial-gradient(ellipse at 85% 10%,#FF00A815,transparent 28%),linear-gradient(115deg,#080808 15%,#111 62%,#191919)}
+    body[data-theme="dark"] .hero-copy,body[data-theme="dark"] .hero-note{color:#c8c8c8}
+    body[data-theme="dark"] .eyebrow{color:var(--cyan)}
+    body[data-theme="dark"] .btn-outline{background:transparent;color:#fff;border-color:#ffffff35}
+    body[data-theme="dark"] .section{background:#080808}
+    body[data-theme="dark"] .section-head h2,body[data-theme="dark"] .section h2{color:#fff}
+    body[data-theme="dark"] .section-desc{color:#aaa}
+    body[data-theme="dark"] .service{background:linear-gradient(145deg,#1b1b1b,#111);border-color:#ffffff12}
+    body[data-theme="dark"] .service h3{color:#fff}
+    body[data-theme="dark"] .service p{color:#aaa}
+    body[data-theme="dark"] .about,body[data-theme="dark"] .team-section{background:#111;border-color:#ffffff0d}
+    body[data-theme="dark"] .about-copy p,body[data-theme="dark"] .value span,body[data-theme="dark"] .step p{color:#aaa}
+    body[data-theme="dark"] .step{border-color:#ffffff20}
+    body[data-theme="dark"] .step h3{color:#fff}
+    body[data-theme="dark"] .contact{background:radial-gradient(ellipse at 85% 20%,#FF00A81b,transparent 35%),#111;border-color:#ffffff0d}
+    body[data-theme="dark"] .contact-info p,body[data-theme="dark"] .contact-item small{color:#aaa}
+    body[data-theme="dark"] .contact-item b{color:#fff}
+    body[data-theme="dark"] .form{background:#080808;border-color:#ffffff18}
+    body[data-theme="dark"] .field label{color:#ddd}
+    body[data-theme="dark"] .field input,body[data-theme="dark"] .field select,body[data-theme="dark"] .field textarea{background:#191919;color:#fff;border-color:#ffffff20}
+    body[data-theme="dark"] .team-card{background:#171717;border-color:#ffffff15}
+    body[data-theme="dark"] .team-meta b{color:#fff}
+    body[data-theme="dark"] .team-meta span,body[data-theme="dark"] .team-note{color:#aaa}
+    /* Better phone layout: compact header, no oversized art, readable cards and touch targets. */
+    @media(max-width:900px){
+      .container{width:min(100% - 36px,760px)}
+      .nav{gap:12px}
+      .links{gap:13px}
+      .nav-tools{gap:6px}
+      .nav-cta{padding:10px 13px}
+    }
+    @media(max-width:700px){
+      .container{width:calc(100% - 32px)}
+      .nav{height:68px;gap:8px}
+      .brand-logo{width:105px;height:48px}
+      .nav-tools{margin-inline-start:auto;gap:5px}
+      .utility-btn{height:35px;min-width:36px;padding:0 8px;border-radius:10px}
+      .admin-link{font-size:11px;padding:7px 9px;border-radius:10px}
+      .nav-cta{display:none}
+      .menu-btn{display:block;width:38px;height:38px;padding:0;border-radius:10px;color:#111;border-color:#d9e0e3;font-size:18px}
+      body[data-theme="dark"] .menu-btn{color:#fff;border-color:#ffffff30}
+      .links{top:68px;right:0;left:0;padding:16px 20px 20px;gap:0;background:#fff;color:#202629;box-shadow:0 18px 25px rgba(0,0,0,.08)}
+      .links a{padding:11px 4px;border-bottom:1px solid #edf0f1;font-size:14px}
+      body[data-theme="dark"] .links{background:#111;color:#eee}
+      body[data-theme="dark"] .links a{border-color:#ffffff12}
+      .hero{min-height:0}
+      .hero-grid{grid-template-columns:1fr;gap:20px;padding:34px 0 48px}
+      .hero-art{grid-row:1;min-height:0;height:auto;padding:4px 0 10px}
+      .art-frame{width:min(66%,270px);aspect-ratio:1.05;border-radius:46% 46% 20px 20px;padding:8px}
+      .art-inner{border-radius:46% 46% 14px 14px}
+      .floating-card{right:2%;bottom:0;padding:9px 13px;font-size:10px;border-radius:12px}
+      .floating-card b{font-size:16px}
+      .hero-content{text-align:center}
+      .eyebrow{justify-content:center;font-size:11px}
+      h1{font-size:clamp(34px,9vw,48px);line-height:1.22;letter-spacing:-1px;margin:14px 0 12px}
+      .hero-copy{font-size:13px;line-height:1.95;margin:0 auto;max-width:520px}
+      .hero-actions{justify-content:center;margin-top:20px;gap:9px}
+      .btn{min-height:45px;padding:10px 16px;font-size:12px}
+      .hero-note{justify-content:center;margin-top:20px;font-size:10px}
+      .section{padding:58px 0}
+      .section-head{margin-bottom:25px;text-align:right}
+      .section h2{font-size:clamp(26px,7vw,34px);line-height:1.35}
+      .section-desc{font-size:12px;line-height:1.9;margin-top:10px}
+      .services{grid-template-columns:1fr 1fr;gap:10px}
+      .service{padding:17px 14px;min-height:178px;border-radius:17px}
+      .service-icon{width:39px;height:39px;border-radius:12px;font-size:18px;margin-bottom:13px}
+      .service h3{font-size:13px;line-height:1.55}
+      .service p{font-size:10px;line-height:1.8}
+      .service .arrow{left:13px;top:13px;font-size:16px}
+      .about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
+      .about-visual{min-height:230px;border-radius:20px}
+      .about-visual:after{font-size:32px}
+      .about-copy p{font-size:12px;line-height:2}
+      .values{gap:10px;margin-top:18px}
+      .value{padding:3px 10px}
+      .value b{font-size:12px}.value span{font-size:10px}
+      .portfolio{grid-template-columns:1fr 1fr;grid-template-rows:175px 135px 135px;gap:9px}
+      .work{border-radius:14px}
+      .work:first-child{grid-column:span 2;grid-row:auto}
+      .work-label{bottom:10px;right:12px}.work-label b{font-size:12px}.work-label span{font-size:9px}
+      .process{grid-template-columns:1fr 1fr;gap:8px}
+      .step{padding:14px 10px}
+      .step-num{font-size:28px}.step h3{font-size:13px}.step p{font-size:10px;line-height:1.8}
+      .team-grid{grid-template-columns:1fr;gap:10px}
+      .team-card{min-height:85px;padding:12px;border-radius:16px}
+      .team-avatar{width:54px;height:54px;flex-basis:54px;border-radius:14px}
+      .contact-info h2{font-size:30px}
+      .contact-info p{font-size:12px}
+      .form{padding:17px;border-radius:18px}
+      .form-row{grid-template-columns:1fr;gap:0}
+      .field{margin-bottom:11px}
+      .field input,.field select,.field textarea{font-size:13px;padding:12px}
+      .footer-row{gap:13px}
+      .footer-copy{font-size:10px;line-height:1.8}
+      .footer-links{gap:12px;font-size:11px}
+      .whatsapp{width:52px;height:52px;bottom:16px;left:16px}
+      .whatsapp svg{width:28px;height:28px}
+    }
+    @media(max-width:380px){
+      .brand-logo{width:88px}
+      .services{gap:8px}
+      .service{padding:14px 11px}
+      .service h3{font-size:12px}
+      .admin-link{padding:6px 7px}
+      .art-frame{width:72%}
+    }
+
     @media(max-width:900px){.links{gap:14px}.hero-grid{gap:20px}.services{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.contact-grid{gap:25px}}
     @media(max-width:700px){.container{width:min(100% - 30px,560px)}.nav{height:70px}.menu-btn{display:block}.nav-cta{display:none}.links{display:none;position:absolute;top:70px;right:0;left:0;background:#111111;padding:20px 25px 25px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{min-height:auto}.hero-grid{grid-template-columns:1fr;padding:72px 0 55px}.hero-art{min-height:360px;grid-row:1}.art-frame{width:75%;max-width:330px}.floating-card{right:0;bottom:20px}.hero-copy{font-size:14px}.hero-note{margin-top:28px}.section{padding:75px 0}.section-head{display:block}.section-desc{margin-top:15px}.services{grid-template-columns:1fr}.service{min-height:190px}.about-grid,.contact-grid{grid-template-columns:1fr}.about-visual{min-height:300px}.portfolio{grid-template-columns:1fr 1fr;grid-template-rows:220px 170px 170px}.work:first-child{grid-column:span 2;grid-row:auto}.process{grid-template-columns:1fr 1fr}.form-row{grid-template-columns:1fr}.footer-row{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+    /* Final responsive overrides: placed last intentionally. */
+    .nav-tools{display:flex;align-items:center;gap:9px}
+    .hero{background:radial-gradient(ellipse at 12% 50%,#00C9F21c,transparent 38%),radial-gradient(ellipse at 85% 12%,#FF00A812,transparent 26%),linear-gradient(115deg,#fff 0%,#f7fbfc 60%,#f1f7f9 100%)}
+    .section{background:#fff}
+    .about,.team-section{background:#f5f8f9}
+    .contact{background:radial-gradient(ellipse at 85% 20%,#FF00A810,transparent 35%),#f4f8f9}
+    body[data-theme="dark"] .section{background:#080808}
+    body[data-theme="dark"] .about,body[data-theme="dark"] .team-section{background:#111}
+    body[data-theme="dark"] .contact{background:#111}
+    @media(max-width:700px){
+      .container{width:calc(100% - 32px)}
+      .nav{height:68px;gap:7px}
+      .brand-logo{width:96px;height:47px}
+      .nav-tools{margin-inline-start:auto;gap:5px}
+      .utility-btn{height:35px;min-width:35px;padding:0 7px}
+      .admin-link{font-size:10px;padding:6px 8px}
+      .nav-cta{display:none}
+      .menu-btn{display:block;width:37px;height:37px;padding:0;color:#111;border-color:#d9e0e3}
+      body[data-theme="dark"] .menu-btn{color:#fff;border-color:#ffffff30}
+      .links{top:68px;right:0;left:0;padding:15px 20px 18px;background:#fff;color:#202629}
+      .links a{padding:10px 4px;border-bottom:1px solid #edf0f1}
+      body[data-theme="dark"] .links{background:#111;color:#eee}
+      .hero{min-height:0}
+      .hero-grid{grid-template-columns:1fr;gap:18px;padding:30px 0 42px}
+      .hero-art{grid-row:1;min-height:0;height:auto;padding:4px 0 10px}
+      .art-frame{width:min(66%,270px);aspect-ratio:1.05;padding:8px}
+      .floating-card{right:2%;bottom:0;padding:9px 13px;font-size:10px}
+      .floating-card b{font-size:16px}
+      .hero-content{text-align:center}
+      .eyebrow{justify-content:center;font-size:11px}
+      h1{font-size:clamp(34px,9vw,48px);line-height:1.22;margin:14px 0 12px}
+      .hero-copy{font-size:13px;line-height:1.95;margin:0 auto}
+      .hero-actions{justify-content:center;margin-top:20px;gap:9px}
+      .hero-note{justify-content:center;margin-top:18px;font-size:10px}
+      .section{padding:56px 0}
+      .section-head{margin-bottom:24px}
+      .section h2{font-size:clamp(26px,7vw,34px)}
+      .section-desc{font-size:12px;line-height:1.9;margin-top:9px}
+      .services{grid-template-columns:1fr 1fr;gap:10px}
+      .service{padding:16px 13px;min-height:172px;border-radius:17px}
+      .service-icon{width:38px;height:38px;margin-bottom:12px}
+      .service h3{font-size:12px;line-height:1.6}
+      .service p{font-size:10px;line-height:1.8}
+      .service .arrow{left:12px;top:12px}
+      .about-grid,.contact-grid{grid-template-columns:1fr;gap:23px}
+      .about-visual{min-height:225px}
+      .about-copy p{font-size:12px;line-height:2}
+      .portfolio{grid-template-columns:1fr 1fr;grid-template-rows:175px 135px 135px;gap:9px}
+      .work:first-child{grid-column:span 2;grid-row:auto}
+      .process{grid-template-columns:1fr 1fr;gap:8px}
+      .step{padding:13px 10px}
+      .step-num{font-size:27px}
+      .step h3{font-size:12px}
+      .step p{font-size:10px}
+      .team-grid{grid-template-columns:1fr;gap:10px}
+      .team-card{min-height:82px;padding:12px}
+      .form{padding:17px}
+      .form-row{grid-template-columns:1fr}
+      .footer-row{flex-direction:column;text-align:center}
+      .footer-links{flex-wrap:wrap;justify-content:center}
+      .whatsapp{width:52px;height:52px;bottom:15px;left:15px}
+    }
+    @media(max-width:380px){.brand-logo{width:82px}.admin-link{padding:6px}.services{gap:8px}.service{padding:13px 10px}}
+
   </style>
 </head>
 <body>
@@ -88,7 +327,12 @@
   <div class="container nav">
     <a class="brand" href="#home" aria-label="فرسان الصفحة الرئيسية"><img class="brand-logo" src="fursan-logo.png" alt="شعار فرسان للدعاية والإعلان"></a>
     <nav class="links" id="navLinks"><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عن فرسان</a><a href="#team">فريق العمل</a><a href="#work">أعمالنا</a><a href="#contact">تواصل معنا</a></nav>
-    <a class="nav-cta" href="https://wa.me/249912342873" target="_blank" rel="noopener">اطلب خدمتك <span>↗</span></a>
+    <div class="nav-tools">
+      <button class="utility-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="utility-btn theme-toggle" id="themeToggle" type="button" aria-label="تغيير المظهر">☾</button>
+      <a class="admin-link" href="admin.html">الإدارة</a>
+      <a class="nav-cta" href="https://wa.me/249912342873" target="_blank" rel="noopener">اطلب خدمتك <span>↗</span></a>
+    </div>
     <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
   </div>
 </header>
@@ -163,6 +407,170 @@
   const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
   menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
   navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+
+  function applyLocalAdminContent(){
+    try{
+      const data=JSON.parse(localStorage.getItem("fursanAdminData")||"{}");
+      if(data.heroTitle) document.querySelector("h1").innerHTML=data.heroTitle;
+      if(data.heroDescription) document.querySelector(".hero-copy").textContent=data.heroDescription;
+      if(data.whatsapp){
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(a=>a.href="https://wa.me/"+data.whatsapp.replace(/\D/g,""));
+        document.querySelectorAll(".contact-item b").forEach(el=>{if(el.textContent.includes("+249"))el.textContent=data.whatsapp});
+      }
+      if(Array.isArray(data.team) && data.team.length){
+        const grid=document.querySelector(".team-grid");
+        if(grid){
+          grid.innerHTML=data.team.map((m,i)=>`<article class="team-card"><div class="team-avatar">${["✦","◈","＋","▤"][i%4]}</div><div class="team-meta"><b>${escapeHtml(m.name||"")}</b><span>${escapeHtml(m.role||"")}</span></div></article>`).join("");
+        }
+      }
+    }catch(e){console.warn("Fursan local content could not be loaded",e)}
+  }
+  function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+  applyLocalAdminContent();
+
+  const i18n = {
+    "فرسان": "Fursan",
+    "الإدارة": "Admin",
+    "الرئيسية": "Home",
+    "خدماتنا": "Services",
+    "عن فرسان": "About Fursan",
+    "فريق العمل": "Our Team",
+    "أعمالنا": "Our Work",
+    "تواصل معنا": "Contact",
+    "اطلب خدمتك": "Request a Service",
+    "إبداع يُرى… وهوية تبقى": "Creativity You Can See. Identity That Lasts.",
+    "نصنع حضورك": "We Build Your Presence",
+    "بأسلوب فرسان.": "The Fursan Way.",
+    "من الفكرة الأولى إلى التنفيذ النهائي، نساعدك على تقديم علامتك التجارية بصورة تلفت الانتباه وتترك أثراً. خدمات التصميم والطباعة والدعاية والإعلان في بورتسودان.": "From the first idea to final production, we help your brand stand out and leave a lasting impression. Design, printing and advertising services in Port Sudan.",
+    "ابدأ مشروعك": "Start Your Project",
+    "اكتشف أعمالنا": "Explore Our Work",
+    "حلول إبداعية للأفراد والشركات والمناسبات": "Creative solutions for people, businesses and events",
+    "ماذا نقدم؟ / OUR SERVICES": "OUR SERVICES",
+    "كل ما تحتاجه علامتك": "Everything Your Brand Needs",
+    "في مكان واحد.": "In One Place.",
+    "مجموعة من الخدمات الإبداعية والإنتاجية التي تساعدك على بناء صورة متناسقة، من التصميم وحتى المنتج النهائي.": "A range of creative and production services to build a consistent brand image, from design to the finished product.",
+    "الطباعة": "Printing",
+    "حلول طباعة لموادك التجارية والترويجية، مع الاهتمام بالتفاصيل وجودة المظهر.": "Printing for business and promotional materials, with care for detail and presentation.",
+    "الدعاية والإعلان": "Advertising",
+    "أفكار ومواد إعلانية تساعد رسالتك على الوصول والظهور بصورة مميزة.": "Advertising ideas and materials that help your message reach people and stand out.",
+    "الشعارات والهويات": "Logos & Brand Identity",
+    "تصميم شعار وهوية بصرية تعكس شخصية مشروعك وتمنحه حضوراً متناسقاً.": "Logo and visual identity design that reflects your business personality and creates a consistent presence.",
+    "اللافتات واللوحات": "Signs & Displays",
+    "تصميم وتجهيز اللوحات والمواد البصرية التي تعرّف بموقعك ونشاطك.": "Design and production of signs and visual displays for your location and business.",
+    "الهدايا الدعائية": "Promotional Gifts",
+    "لمسات تحمل اسم علامتك وتحوّل الهدايا إلى وسيلة تواصل وتذكّر.": "Branded gifts that turn thoughtful items into lasting reminders of your business.",
+    "كروت الأفراح والدعوات": "Wedding Cards & Invitations",
+    "تصاميم دعوات للمناسبات بلمسات أنيقة تعبّر عن المناسبة وأصحابها.": "Elegant invitation designs that reflect the occasion and the people celebrating it.",
+    "البنرات والفلكس": "Banners & Flex Printing",
+    "مواد إعلانية للمحلات والفعاليات والحملات بمقاسات تناسب احتياجك.": "Advertising materials for shops, events and campaigns in sizes that suit your needs.",
+    "من نحن؟ / ABOUT FURSAN": "ABOUT FURSAN",
+    "أفكارك تستحق": "Your Ideas Deserve",
+    "أن تظهر بأفضل صورة.": "To Look Their Best.",
+    "فرسان للدعاية والإعلان والطباعة في بورتسودان. نعمل على تقديم خدمات التصميم والطباعة والإعلان بما يساعد الأفراد وأصحاب الأعمال على إبراز أفكارهم ومشروعاتهم.": "Fursan Advertising & Printing in Port Sudan. We provide design, printing and advertising services that help individuals and businesses present their ideas and projects.",
+    "نؤمن أن التفاصيل تصنع الفرق؛ لذلك يبدأ كل عمل بفهم احتياجك، ثم اختيار الشكل المناسب، وصولاً إلى تنفيذ يعبّر عنك.": "We believe details make the difference. Every project begins by understanding your needs, choosing the right approach and delivering work that represents you.",
+    "اهتمام بالتفاصيل": "Attention to Detail",
+    "كل عنصر له قيمة": "Every element matters",
+    "حلول متنوعة": "Versatile Solutions",
+    "من التصميم إلى الطباعة": "From design to print",
+    "تواصل مباشر": "Direct Communication",
+    "ناقش طلبك بسهولة": "Discuss your project easily",
+    "بورتسودان": "Port Sudan",
+    "السودان": "Sudan",
+    "مختارات بصرية / OUR WORK": "OUR WORK",
+    "مساحة لأعمال": "A Showcase of Work",
+    "تتحدث عن نفسها.": "That Speaks for Itself.",
+    "هذه صور توضيحية مؤقتة لطبيعة الخدمات. تُستبدل بصور أعمال فرسان الحقيقية قبل إطلاق الموقع رسمياً.": "These are illustrative images showing the types of services. They should be replaced with real Fursan projects before the official launch.",
+    "الهوية البصرية": "Brand Identity",
+    "المطبوعات": "Print Design",
+    "التصميم الإبداعي": "Creative Design",
+    "حلول الشركات": "Business Solutions",
+    "دعوات المناسبات": "Event Invitations",
+    "كيف نعمل؟ / THE PROCESS": "HOW WE WORK",
+    "خطوات واضحة،": "A Clear Process,",
+    "من الطلب إلى الإنجاز.": "From Request to Delivery.",
+    "أخبرنا بفكرتك": "Tell Us Your Idea",
+    "شاركنا نوع الخدمة والهدف من المشروع.": "Tell us what service you need and your project goal.",
+    "نحدد التفاصيل": "Define the Details",
+    "نناقش المقاسات والكمية والتصميم والموعد.": "We discuss sizes, quantity, design and timing.",
+    "اعتماد العرض": "Approve the Quote",
+    "نتفق على التفاصيل والتكلفة قبل التنفيذ.": "We agree on the details and cost before production.",
+    "التنفيذ والتسليم": "Production & Delivery",
+    "تبدأ مرحلة تنفيذ طلبك وفق الاتفاق.": "We produce your order according to the agreement.",
+    "لنتحدث عن مشروعك / CONTACT": "LET'S TALK ABOUT YOUR PROJECT",
+    "جاهز تبدأ؟": "Ready to Start?",
+    "نحن بانتظار فكرتك.": "We’re Ready for Your Idea.",
+    "أرسل تفاصيل طلبك وسنفتح لك محادثة واتساب مع رسالة جاهزة لتسهيل التواصل.": "Send your project details and we’ll open WhatsApp with a pre-filled message to make contacting us easy.",
+    "الهاتف / واتساب": "PHONE / WHATSAPP",
+    "الموقع": "LOCATION",
+    "بورتسودان، ولاية البحر الأحمر، السودان": "Port Sudan, Red Sea State, Sudan",
+    "العنوان المنشور على الدليل": "LISTED ADDRESS",
+    "اسمك الكريم": "Your name",
+    "الاسم": "Name",
+    "رقم التواصل": "Phone number",
+    "الخدمة المطلوبة": "Required service",
+    "اختر الخدمة": "Choose a service",
+    "تصميم شعار وهوية بصرية": "Logo & Brand Identity Design",
+    "خدمة أخرى": "Other service",
+    "تفاصيل الطلب": "Project details",
+    "اكتب المقاس أو الكمية أو الموعد أو أي تفاصيل مهمة...": "Enter size, quantity, deadline or any other details...",
+    "إرسال الطلب عبر واتساب": "Send Request via WhatsApp",
+    "فريقنا / OUR TEAM": "OUR TEAM",
+    "الأشخاص وراء": "The People Behind",
+    "كل فكرة مميزة.": "Every Great Idea.",
+    "تعرّف على فريق فرسان. ستُعرض هنا أسماء العاملين وصورهم ومسؤولياتهم بعد تزويدنا بالبيانات المعتمدة من المؤسسة.": "Meet the Fursan team. Team members, photos and roles will appear here once the company provides the confirmed details.",
+    "اسم الموظف": "Team Member",
+    "الإدارة والإشراف": "Management & Supervision",
+    "التصميم والإبداع": "Design & Creative",
+    "الطباعة والتنفيذ": "Printing & Production",
+    "هذه خانات تجريبية وليست أسماء عاملين حقيقية. أرسل أسماء الفريق وصورهم ومسمياتهم الوظيفية لاستبدالها.": "These are placeholders, not real employee names. Send the team names, photos and job titles to replace them.",
+    "الخدمات": "Services",
+    "الأعمال": "Work",
+    "تواصل": "Contact",
+    "جميع الحقوق محفوظة": "All rights reserved"
+  };
+  function setLanguage(lang){
+    const isEn = lang === "en";
+    document.documentElement.lang = isEn ? "en" : "ar";
+    document.documentElement.dir = isEn ? "ltr" : "rtl";
+    document.body.classList.toggle("english", isEn);
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while(node = walker.nextNode()){
+      const original = node.nodeValue;
+      const trimmed = original.trim();
+      if(!trimmed) continue;
+      if(isEn && i18n[trimmed]) node.nodeValue = original.replace(trimmed, i18n[trimmed]);
+      else if(!isEn){
+        const reverse = Object.entries(i18n).find(([ar,en]) => en === trimmed);
+        if(reverse) node.nodeValue = original.replace(trimmed, reverse[0]);
+      }
+    }
+    const attrs = [
+      ["#name","placeholder","اسمك الكريم","Your name"],
+      ["#phone","placeholder","رقم الهاتف","Phone number"],
+      ["#details","placeholder","اكتب المقاس أو الكمية أو الموعد أو أي تفاصيل مهمة...","Enter size, quantity, deadline or any other details..."]
+    ];
+    attrs.forEach(([sel,attr,ar,en])=>{const el=document.querySelector(sel);if(el)el.setAttribute(attr,isEn?en:ar)});
+    document.getElementById("langToggle").textContent = isEn ? "عربي" : "EN";
+    document.getElementById("langToggle").setAttribute("aria-label",isEn?"Switch to Arabic":"Switch to English");
+    localStorage.setItem("fursan-language",lang);
+  }
+  const savedLang = localStorage.getItem("fursan-language") || "ar";
+  const savedTheme = localStorage.getItem("fursan-theme") || "light";
+  document.body.dataset.theme = savedTheme;
+  document.getElementById("themeToggle").textContent = savedTheme === "dark" ? "☀" : "☾";
+  document.getElementById("themeToggle").addEventListener("click",()=>{
+    const next=document.body.dataset.theme==="dark"?"light":"dark";
+    document.body.dataset.theme=next;
+    document.getElementById("themeToggle").textContent=next==="dark"?"☀":"☾";
+    localStorage.setItem("fursan-theme",next);
+  });
+  document.getElementById("langToggle").addEventListener("click",()=>{
+    setLanguage(document.documentElement.lang==="ar"?"en":"ar");
+  });
+  setLanguage(savedLang);
+
   document.getElementById('year').textContent=new Date().getFullYear();
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
   document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));

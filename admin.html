@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><title>إدارة موقع فرسان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cyan:#00C9F2;--pink:#FF00A8;--yellow:#FFE500;--ink:#101214;--muted:#687277;--line:#e4eaed;--surface:#fff;--soft:#f5f8f9}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:var(--ink);font-family:Cairo,sans-serif}.top{background:#080808;color:#fff;padding:16px 0;border-bottom:3px solid var(--cyan)}.wrap{width:min(1040px,calc(100% - 32px));margin:auto}.toprow{display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:110px;height:52px;object-fit:contain;background:#fff;border-radius:8px;padding:3px}.brand b{font-size:18px}.brand small{display:block;color:#aaa;font:11px Manrope}.back{color:#080808;background:var(--cyan);padding:9px 15px;border-radius:12px;font-weight:800;text-decoration:none;font-size:12px}.hero{padding:35px 0 20px}.eyebrow{color:#008eae;font-size:12px;font-weight:800}.hero h1{font-size:clamp(28px,5vw,42px);margin:5px 0}.hero p{color:var(--muted);font-size:13px;margin:0}.notice{margin:18px 0;padding:15px 17px;border:1px solid #f1d889;background:#fff9e8;border-radius:14px;color:#725817;font-size:12px;line-height:1.9}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:45px}.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 12px 30px #142d3908}.card h2{font-size:18px;margin:0 0 15px}.field{margin-bottom:13px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:6px}.field input,.field textarea{width:100%;padding:12px;border:1px solid #dce4e7;border-radius:11px;font:13px Cairo;background:#fafcfc;color:#111}.field textarea{min-height:85px;resize:vertical}.team-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}.btn{border:0;background:#080808;color:#fff;padding:12px 17px;border-radius:12px;font:800 13px Cairo;cursor:pointer}.btn.primary{background:var(--cyan);color:#080808}.btn.secondary{background:#edf2f4;color:#20282b}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.status{font-size:12px;color:#008a58;margin-top:10px;min-height:20px}.small{font-size:11px;color:var(--muted);line-height:1.8}.danger{color:#b02d52}.wide{grid-column:1/-1}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.card{padding:17px}.toprow{align-items:flex-start}.brand b{font-size:15px}.brand img{width:85px;height:45px}.back{white-space:nowrap}.team-row{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<header class="top"><div class="wrap toprow">
+  <div class="brand"><img src="fursan-logo.png" alt="شعار فرسان"><div><b>لوحة إدارة فرسان</b><small>FURSAN WEBSITE ADMIN</small></div></div>
+  <a class="back" href="index.html">العودة إلى الموقع ↗</a>
+</div></header>
+<main class="wrap">
+  <section class="hero"><div class="eyebrow">CONTROL CENTER / لوحة التحكم</div><h1>إدارة محتوى الموقع</h1><p>عدّل النصوص وبيانات التواصل وفريق العمل من واجهة واحدة.</p></section>
+  <div class="notice"><b>تنبيه مهم حول النشر:</b> هذه نسخة إدارة أولية تحفظ التعديلات داخل المتصفح الحالي فقط باستخدام التخزين المحلي. لن تظهر التعديلات للزوار أو على أجهزة أخرى بمجرد رفعها إلى GitHub. يلزم ربط Firebase Authentication وFirestore لتصبح لوحة إدارة حقيقية وآمنة ومتزامنة.</div>
+  <section class="grid">
+    <div class="card"><h2>المحتوى الرئيسي</h2>
+      <div class="field"><label>عنوان الواجهة (يمكن كتابة سطرين باستخدام |)</label><input id="heroTitle" value="نصنع حضورك | بأسلوب فرسان."></div>
+      <div class="field"><label>وصف الواجهة</label><textarea id="heroDescription">من الفكرة الأولى إلى التنفيذ النهائي، نساعدك على تقديم علامتك التجارية بصورة تلفت الانتباه وتترك أثراً. خدمات التصميم والطباعة والدعاية والإعلان في بورتسودان.</textarea></div>
+      <div class="field"><label>رقم واتساب</label><input id="whatsapp" value="+249 91 234 2873" dir="ltr"></div>
+    </div>
+    <div class="card"><h2>فريق العمل</h2>
+      <p class="small">أدخل أسماء الموظفين ومسمياتهم. لا تضف بيانات غير مؤكدة.</p>
+      <div id="teamRows">
+        <div class="team-row"><input class="member-name" placeholder="اسم الموظف"><input class="member-role" placeholder="المسمى الوظيفي"></div>
+        <div class="team-row"><input class="member-name" placeholder="اسم الموظف"><input class="member-role" placeholder="المسمى الوظيفي"></div>
+        <div class="team-row"><input class="member-name" placeholder="اسم الموظف"><input class="member-role" placeholder="المسمى الوظيفي"></div>
+      </div>
+      <button class="btn secondary" id="addMember" type="button">+ إضافة موظف</button>
+    </div>
+    <div class="card wide"><h2>حفظ التعديلات</h2><p class="small">بعد الحفظ، افتح الموقع في المتصفح نفسه لمعاينة البيانات. احتفظ بنسخة احتياطية من المعلومات إذا كنت ستغيّر الجهاز أو المتصفح.</p>
+      <div class="actions"><button class="btn primary" id="save" type="button">حفظ التعديلات محلياً</button><button class="btn secondary" id="load" type="button">استعادة المحفوظ</button><button class="btn secondary" id="reset" type="button">إعادة الافتراضي</button></div><div class="status" id="status" role="status"></div>
+    </div>
+  </section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function readTeam(){return [...document.querySelectorAll("#teamRows .team-row")].map(row=>({name:row.querySelector(".member-name").value.trim(),role:row.querySelector(".member-role").value.trim()})).filter(x=>x.name||x.role)}
+function fillTeam(team){$("teamRows").innerHTML="";(team&&team.length?team:[{},{},{}]).forEach(m=>{const row=document.createElement("div");row.className="team-row";row.innerHTML='<input class="member-name" placeholder="اسم الموظف"><input class="member-role" placeholder="المسمى الوظيفي">';row.querySelector(".member-name").value=m.name||"";row.querySelector(".member-role").value=m.role||"";$("teamRows").appendChild(row)})}
+function load(){const d=JSON.parse(localStorage.getItem("fursanAdminData")||"{}");$("heroTitle").value=d.heroTitle||"نصنع حضورك | بأسلوب فرسان.";$("heroDescription").value=d.heroDescription||"من الفكرة الأولى إلى التنفيذ النهائي، نساعدك على تقديم علامتك التجارية بصورة تلفت الانتباه وتترك أثراً. خدمات التصميم والطباعة والدعاية والإعلان في بورتسودان.";$("whatsapp").value=d.whatsapp||"+249 91 234 2873";fillTeam(d.team);$("status").textContent="تم تحميل البيانات المحفوظة في هذا المتصفح."}
+$("save").addEventListener("click",()=>{const raw=$("heroTitle").value.split("|");const d={heroTitle:raw.map(x=>x.trim()).join("<br>"),heroDescription:$("heroDescription").value.trim(),whatsapp:$("whatsapp").value.trim(),team:readTeam()};localStorage.setItem("fursanAdminData",JSON.stringify(d));$("status").textContent="تم الحفظ محلياً. افتح الموقع في المتصفح نفسه لمعاينة التعديلات."});
+$("load").addEventListener("click",load);
+$("reset").addEventListener("click",()=>{localStorage.removeItem("fursanAdminData");load();$("status").textContent="تمت إعادة البيانات الافتراضية."});
+$("addMember").addEventListener("click",()=>{const row=document.createElement("div");row.className="team-row";row.innerHTML='<input class="member-name" placeholder="اسم الموظف"><input class="member-role" placeholder="المسمى الوظيفي">';$("teamRows").appendChild(row)});
+load();
+</script>
+</body></html>
